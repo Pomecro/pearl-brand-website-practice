@@ -1,121 +1,32 @@
-<!doctype html>
-<html lang="zh-CN" data-type="place">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="page-type" content="place">
-<meta name="page-kind" content="place">
-<meta name="site-kind" content="other">
-<meta name="theme-color" content="#ffffff">
-<meta property="og:title" content="珠光编辑室 Pearl Edit">
-<meta property="og:description" content="编辑你的每一颗闪光。来做一件自己的珍珠首饰。">
-<meta property="og:image" content="https://pearl-edit-studio.wallisdo32.chatgpt.site/assets/thread.webp">
-<title>珠光编辑室 Pearl Edit｜编辑你的每一颗闪光</title>
-<meta name="description" content="一间从校园出发的珍珠首饰手作体验馆。挑选珍珠，试排配色，亲手完成属于你的项链、手链、耳饰或戒指。">
-  [在线预览](https://pomecro.github.io/pearl-brand-website-practice/)
-<link rel="icon" href="mark.svg">
-<link rel="preload" href="assets/pearl.webp" as="image">
-<link rel="preload" href="assets/mother.webp" as="image">
-<link rel="stylesheet" href="style.css">
-<script src="app.js" defer></script>
-</head>
-<body>
-<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
-<symbol id="heart" viewBox="0 0 24 24"><path d="M12 21C10 19.2 2.2 14 2.2 7.9 2.2 2.3 9 1.2 12 6c3-4.8 9.8-3.7 9.8 1.9C21.8 14 14 19.2 12 21Z"/></symbol>
-<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 4.5V19Q7 17.5 12 20Q17 17.5 22 19V4.5Q17 3 12 6V20"/></symbol>
-<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
-</svg>
-<a href="#collection" class="skip">跳至作品系列</a>
-<header>
-<a class="logo" href="#home"><img src="mark.svg" alt="">珠光编辑室</a>
-<nav id="nav" aria-label="网站导航"><a href="#home" class="active">首页</a><a href="#about">品牌理念</a><a href="#workshop">手作体验</a><a href="#studio">珠光工作台</a><a href="#collection">作品系列</a><a href="#moments">体验场景</a></nav>
-<div class="actions"><button class="likes icon" aria-label="我的收藏" title="我的收藏"><svg><use href="#heart"/></svg><b hidden></b></button>
-<button class="solid guide"><svg><use href="#book"/></svg>体验指南</button>
-<button id="menu" class="icon" aria-label="开关导航" aria-controls="nav" aria-expanded="false"><span></span><span></span></button></div>
-</header>
-<main>
-<section id="home" data-enter aria-label="从一颗珍珠到一件首饰">
-<div class="stage">
-<div class="gridlines" aria-hidden="true"></div>
-<canvas id="jewel" aria-hidden="true"></canvas>
-<div class="diagram" aria-hidden="true">
-<div class="note first"><span>圆形珍珠</span><small>PEARL</small></div>
-<div class="note second"><span>珍珠母贝</span><small>MOTHER OF PEARL</small></div>
-<svg class="leaders" viewBox="0 0 600 600"><path d="M6 128H110L238 246"/><path d="M414 411L492 487H616"/><g class="point"><rect x="232" y="240" width="12" height="12"/><rect x="408" y="405" width="12" height="12"/></g></svg>
-</div>
-<div class="copy">
-<div class="kicker"><svg viewBox="0 0 42 28" aria-hidden="true"><g transform="rotate(-14 21 14)"><ellipse cx="21" cy="14" rx="19" ry="11.5"/><ellipse cx="21" cy="14" rx="11" ry="11.5"/><ellipse cx="21" cy="14" rx="4" ry="11.5"/><path d="M2 14H40M6 7Q21 10 36 7M6 21Q21 18 36 21"/></g></svg>PEARL EDIT STUDIO</div>
-<h1><span>编辑你的<svg class="ink" viewBox="0 0 108 106" aria-hidden="true"><path d="M42 40C28 20 20 5 23 5Q28 4 52 32C62 13 68 5 72 5Q76 4 68 38C89 31 102 31 103 35Q104 39 75 53Q99 73 96 78T63 66Q60 102 55 101T44 69C24 87 12 93 12 89Q9 83 32 59C10 53 3 48 5 44Q6 40 45 41"/></svg></span><span>每一颗闪光</span></h1>
-<p>一间从校园出发的珍珠首饰手作体验馆</p>
-<a class="solid explore" href="#try-on">探索作品<span><svg viewBox="0 0 18 18" aria-hidden="true"><circle cx="5" cy="5" r="2.7"/><circle cx="13" cy="5" r="2.7"/><circle cx="5" cy="13" r="2.7"/><circle cx="13" cy="13" r="2.7"/></svg></span></a>
-</div>
-</div></section>
-<section id="about" class="section">
-<div class="wrap">
-<div class="story">
-<div><span class="eyebrow">OUR STORY</span><h2>品牌理念</h2></div>
-<div class="prose"><h3>像编辑文字一样，<br>编辑一串珍珠。</h3><p>珠光编辑室，诞生于大学校园。我们想把课表里空出来的一个下午，留给双手和一点好奇心。</p><p>把一颗圆珠换成歪歪扭扭的异形珠，在两颗白珠之间，穿进一点喜欢的颜色。试戴、拆开、重新排列，直到镜子里的你点点头。</p></div>
-</div>
-<div class="portrait"><img loading="lazy" src="assets/thread.webp" alt="指尖轻捏一颗珍珠，准备穿入细线"></div>
-</div>
-</section>
-<section id="workshop" class="section">
-<div class="wrap">
-<div class="heading"><div><span class="eyebrow">WORKSHOP</span><h2>手作体验</h2></div><button class="plain" data-open="design" aria-haspopup="dialog">线上试串</button></div>
-<div class="process">
-<svg class="seam" viewBox="0 0 1000 850" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 180C180 6 240 16 425 144S742 257 863 154C960 76 895 42 836 114S918 361 649 444C299 546 29 331 94 512S395 819 681 645Q920 505 1011 788"/></svg>
-<article><i>01 / PICK</i><h3>挑一颗主珠</h3><p>把几颗珍珠放在手心，转一转，挑出最喜欢的光泽和轮廓。</p></article>
-<article><i>02 / ARRANGE</i><h3>在桌上试排</h3><p>先把主珠放在中间。两边各添一粒小珠，再试试不对称的排法。</p></article>
-<article><i>03 / STRING</i><h3>顺着细线串起</h3><p>从一端依次穿入。中途多看一眼，让每一颗珠子都站在想要的位置。</p></article>
-<article><i>04 / FINISH</i><h3>戴上试一试</h3><p>对着镜子调好长度，留一点活动的余量，再打结或装上搭扣。</p></article>
-</div>
-</div></section>
-<section id="studio" class="section atelier" aria-labelledby="edit-title">
-<div class="wrap">
-<div class="heading"><div><span class="eyebrow">PEARL ATELIER</span><h2 id="edit-title">珠光工作台</h2></div></div>
-<div class="doors">
-<button id="try-on" class="door create" data-open="design" aria-haspopup="dialog">
-<span class="ghostword" aria-hidden="true">CREATE</span>
-<img class="floating" loading="lazy" src="assets/edit.webp" alt="">
-<span class="doorText"><span class="serial">01 / DESIGN</span><strong>线上试串</strong>
-<span class="blurb">挑选珠子，试排颜色和顺序。<br>转个角度，看看你的设计。</span>
-<span class="go">开始试串<i></i></span></span>
-</button>
-<button class="door visit" data-open="appointments" aria-haspopup="dialog">
-<span class="serial">02 / SEATS</span><span class="counterPill" id="seatsLeft">本机模拟 · 16 席</span>
-<canvas id="miniature" width="1530" height="1088" aria-hidden="true"></canvas>
-<span class="doorFoot"><strong>预约情况</strong><span class="go">查看座位<i></i></span></span>
-</button>
-<button class="door library" data-open="saved" aria-haspopup="dialog">
-<span class="serial">03 / MY EDITS</span><span class="counterPill" id="kept">已存 0 份</span>
-<span class="prints" aria-hidden="true"><span><img loading="lazy" src="assets/earrings.webp" alt=""></span><span><img loading="lazy" src="assets/necklace.webp" alt=""></span><span><img loading="lazy" src="assets/bracelet.webp" alt=""></span></span>
-<span class="doorFoot"><strong>搭配查看</strong><span class="go">我的搭配<i></i></span></span>
-</button>
-</div>
-</div></section>
-<section id="collection" class="section">
-<div class="wrap">
-<div class="heading"><div><span class="eyebrow">COLLECTION</span><h2>作品系列</h2></div>
-<div class="views" role="group" aria-label="切换作品布局"><button class="icon" aria-label="画廊视图" title="画廊视图" aria-pressed="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></button>
-<button class="icon" aria-label="列表视图" title="列表视图" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 6H20M4 12H20M4 18H20"/></svg></button></div></div>
-<div class="grid"></div>
-</div></section>
-<section id="moments" class="section">
-<div class="wrap">
-<div class="heading"><div><span class="eyebrow">MOMENTS</span><h2>体验场景</h2></div></div>
-<div class="moments">
-<div class="momPhotos"><img loading="lazy" src="assets/wear.webp" alt="白色针织衫搭配珍珠短项链" class="show"><img loading="lazy" src="assets/friends.webp" alt="两位朋友在窗边一起串珠" aria-hidden="true"><img loading="lazy" src="assets/gift.webp" alt="装着手作珍珠手链的礼盒" aria-hidden="true"></div>
-<div class="choices">
-<article><h3><button aria-expanded="true" aria-controls="solo">留给自己的下午</button></h3><div id="solo"><p>穿上最常穿的那件上衣，照着领口的弧度，给自己串一条刚刚好的项链。</p></div></article>
-<article><h3><button aria-expanded="false" aria-controls="friends">和好友交换灵感</button></h3><div id="friends"><p>给对方挑一颗主珠，约好同一种配色，再各自完成一条有点不同的手链。</p></div></article>
-<article><h3><button aria-expanded="false" aria-controls="gift">亲手做一份礼物</button></h3><div id="gift"><p>把生日、毕业日，或只有你们懂的数字，藏进一段特别的串珠排列里。</p></div></article>
-<button class="solid guide"><svg><use href="#book"/></svg>体验指南</button>
-</div></div></div>
-</section>
-</main>
-<footer><div class="wrap">
-<div class="footlinks"><a class="logo" href="#home"><img src="mark.svg" alt="">珠光编辑室</a><div><a href="#studio">珠光工作台</a><a href="#collection">作品系列</a><a href="#moments">体验场景</a><a href="#home">回到顶部</a></div></div>
-<div class="wordmark" aria-label="Pearl Edit"><span>PEARL</span><img src="assets/pearl.webp" alt=""><span>EDIT</span></div>
-</div></footer>
-<dialog aria-labelledby="modalTitle"><button class="close icon" aria-label="关闭"><svg><use href="#close"/></svg></button><div id="content"></div></dialog>
-<dialog id="lab" aria-label="珠光工作台"><div id="mount"></div></dialog></body></html>
+<h1 align="center">珠光编辑室 · Pearl Edit</h1>
+<p align="center"><strong>编辑你的每一颗闪光</strong></p>
+<p align="center"><a href="https://pomecro.github.io/pearl-brand-website-practice/"><strong>在线预览 · GitHub Pages</strong></a></p>
+
+珠光编辑室是一间从大学校园出发的珍珠首饰手作体验馆。我们把手作桌搬到网页上，让你在穿线前先试一试。把一颗粉色水晶放在手链正中，再把它移到搭扣旁，看看你更喜欢哪一种。
+
+| 初光 · 项链 | 桃雾 · 手链 | 潮汐 · 耳饰 | 花信 · 戒指 |
+| :---: | :---: | :---: | :---: |
+| ![初光珍珠项链](assets/necklace.webp) | ![桃雾珍珠手链](assets/bracelet.webp) | ![潮汐珍珠耳饰](assets/earrings.webp) | ![花信珍珠戒指](assets/ring.webp) |
+
+## 从一颗珍珠开始
+
+向下滚动，母贝渐渐隐去，散落的珍珠串成一条项链。继续往下，四张手作卡片从左右两侧依次飞入，带你走过选珠、试排、穿线和试戴的过程。
+
+想直接动手？点击首屏的 **探索作品**，就能跳到珠光工作台的 **线上试串** 卡片。
+
+## 珠光工作台
+
+| 入口 | 可以做什么 |
+| --- | --- |
+| **线上试串** | 从「月白」「粉霞」「深海」中挑一组配色，替换珍珠、调整顺序，旋转手链查看效果。满意后，为搭配命名并保存。 |
+| **预约情况** | 在立体工作室里把鼠标移到椅子上，看它向外拉开。点击椅子可预选座位，也可以切换日期、选择多个座位或取消模拟预约。 |
+| **搭配查看** | 找回保存的设计，查看估价、继续编辑，或将搭配预览导出为 PNG、SVG 图片。 |
+
+> 试串价格仅供参考。搭配、收藏和模拟预约保存在当前浏览器中，不会跨设备同步。模拟预约不会发送到门店。
+
+## 交互与实现
+
+- **页面布局**用原生 HTML、CSS 和 JavaScript 实现，适配桌面与手机屏幕。
+- **首屏动效**用 Canvas 绘制珍珠和项链，滚动位置决定成饰进度。桌面端移动鼠标即可看到视差。手机端请通过 HTTPS 访问，在支持的设备上轻触首屏并按需授权，再倾斜手机。
+- **试串预览**用 SVG 绘制珠子排列，搭配方案通过 `localStorage` 保存在浏览器中。
+- **减少动态效果**开启时，手作卡片直接显示在最终位置，首屏关闭视差。
