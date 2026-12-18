@@ -1,5 +1,6 @@
 <h1 align="center">珠光编辑室 · Pearl Edit</h1>
 <p align="center"><strong>编辑你的每一颗闪光</strong></p>
+<p align="center"><a href="https://pomecro.github.io/pearl-brand-website-practice/"><strong>在线预览 · GitHub Pages</strong></a></p>
 
 珠光编辑室是一间从大学校园出发的珍珠首饰手作体验馆。我们把手作桌搬到网页上，让你在穿线前先试一试。把一颗粉色水晶放在手链正中，再把它移到搭扣旁，看看你更喜欢哪一种。
 
@@ -22,16 +23,6 @@
 | **搭配查看** | 找回保存的设计，查看估价、继续编辑，或将搭配预览导出为 PNG、SVG 图片。 |
 
 > 试串价格仅供参考。搭配、收藏和模拟预约保存在当前浏览器中，不会跨设备同步。模拟预约不会发送到门店。
-
-## 本地预览
-
-下载并解压仓库，保留 `assets/`、`app.js`、`style.css` 和 `mark.svg` 的相对位置。直接用浏览器打开 `index.html` 即可预览，无需安装依赖或构建项目。
-
-如果已安装 Python 3，也可以在仓库根目录运行以下命令，再访问 [本地预览页](http://127.0.0.1:8000/)。
-
-```sh
-python -m http.server 8000 --bind 127.0.0.1
-```
 
 ## 交互与实现
 
